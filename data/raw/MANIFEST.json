@@ -1,0 +1,32 @@
+{
+ "openttd.md": {
+  "url": "https://raw.githubusercontent.com/OpenTTD/OpenTTD/master/changelog.md",
+  "bytes": 668342,
+  "sha256": "b464a29e5fc05d8cdcb7dd83af50a76ab02299a06d56f4c9e8dbcff6ccd35ce4",
+  "fetched": "2026-12-15"
+ },
+ "wz2100.txt": {
+  "url": "https://raw.githubusercontent.com/Warzone2100/warzone2100/master/ChangeLog",
+  "bytes": 458771,
+  "sha256": "820b6ab3c9cfc7181108fd80cc9cbf9386ed9fbe333862e1438cbf3ba733f5a9",
+  "fetched": "2026-12-15"
+ },
+ "freeorion.md": {
+  "url": "https://raw.githubusercontent.com/freeorion/freeorion/master/ChangeLog.md",
+  "bytes": 199886,
+  "sha256": "d9ae06a8b1bcb73c62806e04650fe80ad369b1064d313e6526a040caa88ca099",
+  "fetched": "2026-12-15"
+ },
+ "openrct2.txt": {
+  "url": "https://raw.githubusercontent.com/OpenRCT2/OpenRCT2/develop/distribution/changelog.txt",
+  "bytes": 236526,
+  "sha256": "695d3a6f42945f73ce9bfb24c858580a28cc1f3d0f5095409ace021be16eb852",
+  "fetched": "2026-12-15"
+ },
+ "openloco.md": {
+  "url": "https://raw.githubusercontent.com/OpenLoco/OpenLoco/master/CHANGELOG.md",
+  "bytes": 64786,
+  "sha256": "b142ec104e57bf76df0975360595072729f5e127f809d0b1cb149a3ce16d35a5",
+  "fetched": "2026-12-15"
+ }
+}
