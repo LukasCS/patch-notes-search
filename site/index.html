@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Patch Notes Search</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Patch Notes Search</h1>
+  <p class="sub">22 years of change logs from five open-source games, searchable with typos.</p>
+  <p id="mode" class="mode" role="status">Loading…</p>
+</header>
+
+<main>
+  <section class="searchbar">
+    <label for="q" class="visually-hidden">Search the patch notes</label>
+    <input id="q" type="search" placeholder="Try: multipalyer desync" autocomplete="off" spellcheck="false">
+    <label class="toggle"><input id="fuzzy" type="checkbox" checked> Allow typos</label>
+    <select id="sort" aria-label="Order of results">
+      <option value="relevance">Best match first</option>
+      <option value="newest">Newest first</option>
+    </select>
+  </section>
+
+  <div class="layout">
+    <aside class="filters" aria-label="Filters">
+      <fieldset>
+        <legend>Game</legend>
+        <div id="games"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Kind of change</legend>
+        <div id="categories"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Years</legend>
+        <label>From <input id="from" type="number" min="2004" max="2026" placeholder="2004"></label>
+        <label>To <input id="to" type="number" min="2004" max="2026" placeholder="2026"></label>
+      </fieldset>
+      <section id="replay" hidden>
+        <h2>Recorded searches</h2>
+        <ol id="steps"></ol>
+        <div class="controls">
+          <button id="prev" type="button">Back</button>
+          <button id="play" type="button">Pause</button>
+          <button id="next" type="button">Next</button>
+        </div>
+      </section>
+    </aside>
+
+    <section class="results" aria-live="polite">
+      <p id="summary"></p>
+      <p id="dym" hidden></p>
+      <div id="years" class="years" aria-label="Matches per year"></div>
+      <ol id="hits"></ol>
+    </section>
+  </div>
+</main>
+
+<footer>
+  Sources and licenses: <a href="sources.html">sources.html</a>. Each entry is a line of a game's own change log.
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
