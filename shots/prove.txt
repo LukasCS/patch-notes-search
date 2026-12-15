@@ -1,0 +1,29 @@
+engine            opensearch 2.19.1
+entries           16691 from 5 games, 2004-2026 (148 without a date)
+index from empty  1.02 s
+typo benchmark    meant word in top 10: typos allowed 23/24, typos not allowed 1/24; 'did you mean' right 21/24
+   multipalyer   -> multiplayer    exact     0 hits  typos   228 hits  top10 yes  suggestion multiplayer
+   rolercoaster  -> rollercoaster  exact     0 hits  typos    12 hits  top10 yes  suggestion rollercoaster
+   screnshot     -> screenshot     exact     0 hits  typos    75 hits  top10 yes  suggestion screenshot
+   pathfinidng   -> pathfinding    exact     0 hits  typos    23 hits  top10 yes  suggestion pathfinding
+   tranlsation   -> translation    exact     0 hits  typos   152 hits  top10 yes  suggestion translation
+   crahs         -> crash          exact     0 hits  typos   774 hits  top10 yes  suggestion crash
+   vehicel       -> vehicle        exact     0 hits  typos   884 hits  top10 yes  suggestion vehicle
+   stattion      -> station        exact     0 hits  typos   470 hits  top10 yes  suggestion station
+   resoluton     -> resolution     exact     0 hits  typos    75 hits  top10 yes  suggestion resolution
+   keybord       -> keyboard       exact     0 hits  typos    58 hits  top10 yes  suggestion keyboard
+   soundtrak     -> soundtrack     exact     0 hits  typos     2 hits  top10 yes  suggestion soundtrack
+   helicoptor    -> helicopter     exact     0 hits  typos    29 hits  top10 yes  suggestion helicopter
+   aircarft      -> aircraft       exact     0 hits  typos    99 hits  top10 yes  suggestion aircraft
+   signall       -> signal         exact   111 hits  typos   111 hits  top10 yes  suggestion signals
+   tunell        -> tunnel         exact     0 hits  typos   115 hits  top10 yes  suggestion tunnels
+   brigde        -> bridge         exact     0 hits  typos   187 hits  top10 yes  suggestion bridge
+   contruction   -> construction   exact     0 hits  typos   138 hits  top10 yes  suggestion construction
+   scenaro       -> scenario       exact     0 hits  typos   428 hits  top10 yes  suggestion scenario
+   campagin      -> campaign       exact     0 hits  typos   124 hits  top10 yes  suggestion campaign
+   reserach      -> research       exact     0 hits  typos   215 hits  top10 yes  suggestion research
+   artilery      -> artillery      exact     0 hits  typos    27 hits  top10 yes  suggestion artillery
+   widnow        -> window         exact     0 hits  typos  1320 hits  top10 yes  suggestion window
+   contoller     -> controller     exact     0 hits  typos    14 hits  top10 NO   suggestion controlled
+   timetabel     -> timetable      exact     0 hits  typos    31 hits  top10 yes  suggestion timetable
+speed             1200 searches (60 different): inside the engine p50 6 ms, p95 10 ms; whole request p50 10.7 ms, p95 16.5 ms

@@ -1,0 +1,20 @@
+[PASS] docker compose up -d starts OpenSearch
+[PASS] OpenSearch answers at http://127.0.0.1:9200
+       engine: opensearch 2.19.1
+[PASS] the five change logs give 16691 entries (more than 15,000)
+[PASS] all five games are there: FreeOrion, OpenLoco, OpenRCT2, OpenTTD, Warzone 2100
+[PASS] the dated entries cover 2004 to 2026
+[PASS] the index holds all 16691 entries
+[PASS] 'multiplayer desync' finds 12 entries, words marked
+[PASS] the typo 'multipalyer desync' finds 12 entries with typos allowed, 0 without
+[PASS] it offers 'did you mean': multiplayer desync
+[PASS] the game filter keeps only OpenLoco (93 entries)
+[PASS] the year filter keeps 2007 to 2009 (21 entries)
+[PASS] the kind filter keeps only removals (3 entries)
+[PASS] stemming: 'crashing' also finds 'crash'
+[PASS] 'newest first' sorts by date (top: 2026-12-06)
+[PASS] the live page server answers at http://127.0.0.1:44195
+[PASS] /api/search?q=rolercoaster gives 12 entries and 'did you mean rollercoaster'
+[PASS] the page itself is served
+[PASS] site/recording.json holds 9 recorded searches for the GitHub Pages copy
+18 of 18 checks passed
