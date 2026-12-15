@@ -113,7 +113,7 @@ def main() -> int:
         srv.terminate()
         srv.wait(10)
 
-    rec = json.loads((ROOT / "site" / "recording.json").read_text())
+    rec = json.loads((ROOT / "site" / "recording.json").read_text(encoding="utf-8"))
     check(len(rec["steps"]) >= 5 and all(s["response"]["hits"] or s["response"]["total"] == 0 for s in rec["steps"]),
           f"site/recording.json holds {len(rec['steps'])} recorded searches for the GitHub Pages copy")
 

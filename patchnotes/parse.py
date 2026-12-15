@@ -157,7 +157,7 @@ def parse_text(game_id: str, game: str, fmt: str, text: str) -> list[dict]:
 
 
 def load_sources() -> list[dict]:
-    return json.loads((ROOT / "sources.json").read_text())
+    return json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))
 
 
 def parse_all(raw_dir: Path | None = None) -> list[dict]:

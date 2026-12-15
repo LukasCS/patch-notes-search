@@ -51,7 +51,7 @@ def chart_per_year() -> None:
 
 
 def recorded_search(step_no: int, dest: str) -> None:
-    rec = json.loads((ROOT / "site" / "recording.json").read_text())
+    rec = json.loads((ROOT / "site" / "recording.json").read_text(encoding="utf-8"))
     step = rec["steps"][step_no]
     res = step["response"]
     lines = [f"GET /api/search  {json.dumps(step['request'])}",
@@ -68,8 +68,8 @@ def recorded_search(step_no: int, dest: str) -> None:
 
 def main() -> int:
     SHOTS.mkdir(exist_ok=True)
-    text_png((SHOTS / "see_it_run.txt").read_text(), str(SHOTS / "1-see-it-run.png"), "python tools/see_it_run.py")
-    text_png((SHOTS / "prove.txt").read_text(), str(SHOTS / "2-typo-benchmark.png"), "python tools/prove.py")
+    text_png((SHOTS / "see_it_run.txt").read_text(encoding="utf-8"), str(SHOTS / "1-see-it-run.png"), "python tools/see_it_run.py")
+    text_png((SHOTS / "prove.txt").read_text(encoding="utf-8"), str(SHOTS / "2-typo-benchmark.png"), "python tools/prove.py")
     chart_per_year()
     recorded_search(0, "4-search-with-a-typo.png")
     recorded_search(2, "5-filters.png")

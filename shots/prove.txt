@@ -1,6 +1,6 @@
-engine            opensearch 2.19.1
+engine            elasticsearch 9.5.7
 entries           16691 from 5 games, 2004-2026 (148 without a date)
-index from empty  1.02 s
+index from empty  1.01 s
 typo benchmark    meant word in top 10: typos allowed 23/24, typos not allowed 1/24; 'did you mean' right 21/24
    multipalyer   -> multiplayer    exact     0 hits  typos   228 hits  top10 yes  suggestion multiplayer
    rolercoaster  -> rollercoaster  exact     0 hits  typos    12 hits  top10 yes  suggestion rollercoaster
@@ -26,4 +26,4 @@ typo benchmark    meant word in top 10: typos allowed 23/24, typos not allowed 1
    widnow        -> window         exact     0 hits  typos  1320 hits  top10 yes  suggestion window
    contoller     -> controller     exact     0 hits  typos    14 hits  top10 NO   suggestion controlled
    timetabel     -> timetable      exact     0 hits  typos    31 hits  top10 yes  suggestion timetable
-speed             1200 searches (60 different): inside the engine p50 6 ms, p95 10 ms; whole request p50 10.7 ms, p95 16.5 ms
+speed             1200 searches (60 different): inside the engine p50 15 ms, p95 40 ms; whole request p50 25.9 ms, p95 57.8 ms

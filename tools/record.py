@@ -48,20 +48,20 @@ def main() -> int:
         res = run(req)
         rec["steps"].append({"label": label, "request": req, "response": res})
         print(f"{label:45} {res['total']:6} hits  {res['took_ms']:4} ms  did you mean: {res['did_you_mean']}")
-    (ROOT / "site" / "recording.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1))
+    (ROOT / "site" / "recording.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1), encoding="utf-8")
 
     rows = []
-    for s in json.loads((ROOT / "sources.json").read_text()):
+    for s in json.loads((ROOT / "sources.json").read_text(encoding="utf-8")):
         rows.append(f"<tr><td>{html.escape(s['game'])}</td><td><a href=\"{html.escape(s['url'])}\">change log</a></td>"
                     f"<td><a href=\"{html.escape(s['license_url'])}\">{html.escape(s['license'])}</a></td></tr>")
-    (ROOT / "site" / "sources.html").write_text(f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
+    (ROOT / "site" / "sources.html").write_text(f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><link rel="icon" href="data:,">
 <title>Patch Notes Search: sources</title><link rel="stylesheet" href="style.css"></head><body><main>
 <h1>Sources</h1><p>Every entry in the search is one line of the change log that each game's own developers keep in
 their repository. The text is theirs, used under the license of each repository. A copy of each file as it was
 indexed is in <code>data/raw/</code> of this project's repository.</p>
 <table><tr><th>Game</th><th>File</th><th>License</th></tr>{''.join(rows)}</table>
 <p><a href="index.html">Back to the search</a></p></main></body></html>
-""")
+""", encoding="utf-8")
     print("wrote site/recording.json and site/sources.html")
     return 0
 

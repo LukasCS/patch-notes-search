@@ -26,7 +26,7 @@ def main() -> int:
         manifest[src["file"]] = {"url": src["url"], "bytes": len(r.content), "sha256": hashlib.sha256(r.content).hexdigest(),
                               "fetched": dt.date.today().isoformat()}
         print(f"{src['game']:14} {len(r.content):9,} bytes  {src['url']}")
-    (raw / "MANIFEST.json").write_text(json.dumps(manifest, indent=1))
+    (raw / "MANIFEST.json").write_text(json.dumps(manifest, indent=1), encoding="utf-8")
     return 0
 
 

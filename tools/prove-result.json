@@ -1,12 +1,12 @@
 {
- "engine": "opensearch 2.19.1",
+ "engine": "elasticsearch 9.5.7",
  "entries": 16691,
  "indexed": 16691,
  "games": 5,
  "first_year": 2004,
  "last_year": 2026,
  "undated": 148,
- "index_seconds": 1.02,
+ "index_seconds": 1.01,
  "typos": {
   "rows": [
    {
@@ -330,9 +330,9 @@
  "speed": {
   "searches": 1200,
   "distinct": 60,
-  "engine_p50_ms": 6.0,
-  "engine_p95_ms": 10.0,
-  "request_p50_ms": 10.7,
-  "request_p95_ms": 16.5
+  "engine_p50_ms": 15.0,
+  "engine_p95_ms": 39.95,
+  "request_p50_ms": 25.9,
+  "request_p95_ms": 57.8
  }
 }

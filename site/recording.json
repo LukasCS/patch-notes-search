@@ -1,6 +1,6 @@
 {
  "recorded_at": "2026-12-15",
- "engine": "OpenSearch 2.19.1",
+ "engine": "Elasticsearch 9.5.7",
  "documents": 16691,
  "steps": [
   {
@@ -15,8 +15,8 @@
      "sort": "relevance"
     },
     "total": 12,
-    "took_ms": 14,
-    "wall_ms": 21.5,
+    "took_ms": 50,
+    "wall_ms": 57.4,
     "hits": [
      {
       "game": "OpenRCT2",
@@ -171,7 +171,7 @@
     },
     "total": 0,
     "took_ms": 5,
-    "wall_ms": 9.9,
+    "wall_ms": 11.8,
     "hits": [],
     "facets": {
      "games": {},
@@ -227,8 +227,8 @@
      "sort": "relevance"
     },
     "total": 17,
-    "took_ms": 3,
-    "wall_ms": 8.3,
+    "took_ms": 16,
+    "wall_ms": 42.4,
     "hits": [
      {
       "game": "OpenTTD",
@@ -386,8 +386,8 @@
      "sort": "relevance"
     },
     "total": 35,
-    "took_ms": 7,
-    "wall_ms": 13.5,
+    "took_ms": 34,
+    "wall_ms": 63.6,
     "hits": [
      {
       "game": "OpenTTD",
@@ -436,7 +436,7 @@
       "category": "fix",
       "section": null,
       "text": "Don't crash when saving a crashlog save with no main window open (#11586)",
-      "html": "Don't <mark>crash</mark> <mark>when</mark> <mark>saving</mark> a crashlog <mark>save</mark> with no main window open (#11586)",
+      "html": "Don't <mark>crash</mark> <mark>when</mark> <mark>saving</mark> a crashlog save with no main window open (#11586)",
       "score": 69.80817
      },
      {
@@ -476,7 +476,7 @@
       "category": "fix",
       "section": null,
       "text": "Fix crash when loading save from 1.7.2 (#7892)",
-      "html": "Fix <mark>crash</mark> <mark>when</mark> loading <mark>save</mark> from 1.7.2 (#7892)",
+      "html": "Fix <mark>crash when loading save</mark> from 1.7.2 (#7892)",
       "score": 49.44362
      },
      {
@@ -486,7 +486,7 @@
       "category": "fix",
       "section": null,
       "text": "Crash when loading crash save with no viewport coordinates (#15550)",
-      "html": "<mark>Crash</mark> <mark>when</mark> loading <mark>crash</mark> <mark>save</mark> with no viewport coordinates (#15550)",
+      "html": "<mark>Crash when loading crash save</mark> with no viewport coordinates (#15550)",
       "score": 46.664307
      }
     ],
@@ -542,8 +542,8 @@
      "sort": "relevance"
     },
     "total": 12,
-    "took_ms": 10,
-    "wall_ms": 14.4,
+    "took_ms": 25,
+    "wall_ms": 31.5,
     "hits": [
      {
       "game": "OpenRCT2",
@@ -697,8 +697,8 @@
      "sort": "newest"
     },
     "total": 60,
-    "took_ms": 8,
-    "wall_ms": 14.1,
+    "took_ms": 25,
+    "wall_ms": 31.2,
     "hits": [
      {
       "game": "OpenTTD",
@@ -860,8 +860,8 @@
      "sort": "relevance"
     },
     "total": 4,
-    "took_ms": 8,
-    "wall_ms": 12.9,
+    "took_ms": 19,
+    "wall_ms": 26.2,
     "hits": [
      {
       "game": "Warzone 2100",
@@ -959,8 +959,8 @@
      "sort": "relevance"
     },
     "total": 27,
-    "took_ms": 8,
-    "wall_ms": 13.8,
+    "took_ms": 19,
+    "wall_ms": 25.9,
     "hits": [
      {
       "game": "OpenTTD",
@@ -1115,8 +1115,8 @@
      "sort": "newest"
     },
     "total": 16691,
-    "took_ms": 4,
-    "wall_ms": 8.3,
+    "took_ms": 7,
+    "wall_ms": 14.2,
     "hits": [
      {
       "game": "OpenRCT2",

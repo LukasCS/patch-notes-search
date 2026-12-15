@@ -103,7 +103,7 @@ def main() -> int:
     s = result["speed"]
     print(f"speed             {s['searches']} searches ({s['distinct']} different): inside the engine p50 {s['engine_p50_ms']:.0f} ms, "
           f"p95 {s['engine_p95_ms']:.0f} ms; whole request p50 {s['request_p50_ms']} ms, p95 {s['request_p95_ms']} ms")
-    (ROOT / "tools" / "prove-result.json").write_text(json.dumps(result, indent=1))
+    (ROOT / "tools" / "prove-result.json").write_text(json.dumps(result, indent=1), encoding="utf-8")
     return 0
 
 

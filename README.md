@@ -3,14 +3,15 @@
 Twenty-two years of patch notes from five open-source games in one search box. A typo still finds what was
 meant, and the results can be narrowed by game, by kind of change and by year.
 
-> It ran against **OpenSearch 2.19.1 in Docker**, not against Elasticsearch: the Elasticsearch download was
-> not reachable where it was built. The code only uses the REST endpoints both share (`PUT /index`, `_bulk`,
-> `_search`, `_count`, `_refresh`), so pointing `SEARCH_URL` at an Elasticsearch server is the only change.
+> It runs on **Elasticsearch 9.5.7** and on **OpenSearch 2.19.1**, both in Docker, with the same code: it only
+> uses the REST endpoints both share (`PUT /index`, `_bulk`, `_search`, `_count`, `_refresh`), so `SEARCH_URL`
+> is the only thing that changes. All checks and tests pass on both; the GitHub Pages copy replays a recording
+> made on Elasticsearch.
 
-**See it:** `site/` is the page. Opened from GitHub Pages it plays a recording of real searches
-(`site/recording.json`); started with the command below it searches live.
+**See it:** https://lukascs.github.io/patch-notes-search/ plays a recording of real searches
+(`site/recording.json`); started with the command below, the same page searches live.
 
-![A recorded search: the typo "multipalyer desync" finds twelve entries and offers "multiplayer desync"](shots/4-search-with-a-typo.png)
+![The live page on Elasticsearch: the typo "multipalyer desync" finds twelve entries and offers "multiplayer desync"](shots/4-search-with-a-typo.png)
 
 ## What it does
 
@@ -31,18 +32,23 @@ the word in front ("Fix:", "Add:", "Feature:", "Removed:") or, without one, from
 
 ## Measured
 
-`python tools/prove.py`, 2026-12-15, on a 4-core cloud workspace, OpenSearch 2.19.1 in Docker 29.10.1, one shard.
-The result is saved in `tools/prove-result.json`.
+`python tools/prove.py`, 2026-12-15, one shard, Docker. The last run is saved in `tools/prove-result.json` and
+`shots/prove.txt`.
 
-| | |
-|---|---:|
-| Entries indexed | 16,691 |
-| Time to build the index from empty (parse not included) | 1.02 s |
-| Typo benchmark: the meant word in the top 10, typos allowed | 23 of 24 |
-| Typo benchmark: the meant word in the top 10, typos not allowed | 1 of 24 |
-| "Did you mean" gives the meant word | 21 of 24 |
-| Time inside the engine, 1,200 searches (60 different), median / 95th percentile | 6 ms / 10 ms |
-| Time of the whole request from Python, median / 95th percentile | 10.7 ms / 16.5 ms |
+| | OpenSearch 2.19.1, Linux build machine (4 cores) | OpenSearch 2.19.1, Windows laptop | Elasticsearch 9.5.7, Windows laptop |
+|---|---:|---:|---:|
+| Entries indexed | 16,691 | 16,691 | 16,691 |
+| Time to build the index from empty (parse not included) | 1.02 s | 1.35 s | 1.01 s |
+| Typo benchmark: the meant word in the top 10, typos allowed | 23 of 24 | 23 of 24 | 23 of 24 |
+| Typo benchmark: the meant word in the top 10, typos not allowed | 1 of 24 | 1 of 24 | 1 of 24 |
+| "Did you mean" gives the meant word | 21 of 24 | 21 of 24 | 21 of 24 |
+| Time inside the engine, 1,200 searches (60 different), median / 95th percentile | 6 / 10 ms | 8 / 21 ms | 15 / 40 ms |
+| Time of the whole request from Python, median / 95th percentile | 10.7 / 16.5 ms | 22.5 / 45.8 ms | 25.9 / 57.8 ms |
+
+The laptop is an Intel Core Ultra 9 275HX (24 cores) with Windows 11 and Docker Desktop 29.9.2; both engines ran
+with a 1 GB Java heap. Its timings moved between runs (an earlier Elasticsearch run measured 12 / 27 ms inside
+the engine), so they show the order of magnitude, not a contest between the engines. Relevance was identical on
+all three: the same 24 typos, the same hits, the same suggestions.
 
 The typo benchmark is 24 misspelled words, each with the word that was meant (`tools/prove.py`, `TYPOS`). The
 one miss: "contoller" finds entries about "controlled" before "controller". The one exact hit without typos is
@@ -60,8 +66,22 @@ python -m patchnotes.server             # then open http://127.0.0.1:8042
 docker compose down                     # when done
 ```
 
-`tools/see_it_run.py` exits with 0 only if all checks pass. On 2026-12-15 it printed `18 of 18 checks passed`
-(full output: `shots/see_it_run.txt`).
+For Elasticsearch instead of OpenSearch:
+
+```
+docker run -d --name pn-es -p 127.0.0.1:9201:9200 -e discovery.type=single-node -e xpack.security.enabled=false elasticsearch:9.5.7
+SEARCH_URL=http://127.0.0.1:9201 python tools/see_it_run.py
+```
+
+`tools/see_it_run.py` exits with 0 only if all checks pass. On 2026-12-15 on the laptop it printed
+`18 of 18 checks passed` with OpenSearch (it starts it with Docker Compose) and `17 of 17` with Elasticsearch at
+`SEARCH_URL` (the Compose check is skipped then; full output: `shots/see_it_run.txt`).
+
+`python tools/browser_shots.py` opens the live page and the Pages copy in Chromium and takes the pictures below.
+
+| | |
+|---|---|
+| ![Filters: OpenRCT2 only, 2016 to 2020](shots/5-filters.png) | ![The GitHub Pages copy replaying the recording](shots/6-pages-replay.png) |
 
 ## How it is built
 
@@ -86,12 +106,13 @@ phrase in order with two words of slack (boost 4), and all words with typos allo
 
 - `tests/test_parse.py`: 5 tests of the four layouts and of the kind-of-change rule, with small samples written
   into the test, and 1 over the whole snapshot (more than 15,000 entries, unique ids, five games).
-- `tests/test_search.py`: 7 tests against a real OpenSearch in its own index: the count, three typos, three
+- `tests/test_search.py`: 7 tests against a real Elasticsearch or OpenSearch in its own index: the count, three typos, three
   filters combined, facet counts that add up, marked words. Skipped when no server answers at `SEARCH_URL`.
-- GitHub Actions (`.github/workflows/ci.yml`) runs both and `tools/see_it_run.py` with OpenSearch as a service
-  container. Not run yet on GitHub: the repository is not published.
+- GitHub Actions (`.github/workflows/ci.yml`) runs both and `tools/see_it_run.py` twice, with OpenSearch 2.19.1 and with Elasticsearch 9.5.7 as a service
+  container.
 
-On 2026-12-15: `python -m pytest -q` gave `13 passed`.
+On 2026-12-15 on the laptop: `python -m pytest -q` gave `13 passed` against Elasticsearch 9.5.7 and against
+OpenSearch 2.19.1.
 
 ## Data and licenses
 
@@ -111,13 +132,13 @@ The code of this project is MIT (`LICENSE`).
 
 ## Tested with
 
-Python 3.12.3, requests 2.34.2, pytest 9.2.0, matplotlib 3.11.2 (pictures only), OpenSearch 2.19.1
-(`opensearchproject/opensearch:2.19.1`), Docker 29.10.1, Docker Compose 5.8.1, Linux.
+- Linux build machine: Python 3.12.3, requests 2.34.2, pytest 9.2.0, matplotlib 3.11.2 (pictures only),
+  OpenSearch 2.19.1 (`opensearchproject/opensearch:2.19.1`), Docker 29.10.1, Docker Compose 5.8.1.
+- Windows 11 laptop: Python 3.13.15, the same packages, Elasticsearch 9.5.7 (`elasticsearch:9.5.7`) and
+  OpenSearch 2.19.1 in Docker Desktop 29.9.2, Playwright 1.66.0 with Chromium for the pictures. Running here
+  found that files were read and written without an encoding, which fails on Windows (cp1252); every file is
+  now read and written as UTF-8.
 
 ## Not run yet
 
-- Against Elasticsearch itself (its image could not be downloaded where this was built).
-- The GitHub Actions workflows (the repository is not published yet).
-- The page in a browser. `site/app.js` passed `node --check`, and the live server was checked over HTTP by
-  `tools/see_it_run.py`, but no browser was available where this was built. The pictures in `shots/` are drawn
-  from real outputs (the check run, the benchmark, the recording and the parsed data), not taken of the page.
+- A hosted Elasticsearch or OpenSearch service (everything ran in local Docker containers).
