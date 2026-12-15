@@ -1,0 +1,1266 @@
+{
+ "recorded_at": "2026-12-15",
+ "engine": "OpenSearch 2.19.1",
+ "documents": 16691,
+ "steps": [
+  {
+   "label": "A typo: multipalyer desync",
+   "request": {
+    "q": "multipalyer desync"
+   },
+   "response": {
+    "query": "multipalyer desync",
+    "params": {
+     "fuzzy": true,
+     "sort": "relevance"
+    },
+    "total": 12,
+    "took_ms": 14,
+    "wall_ms": 21.5,
+    "hits": [
+     {
+      "game": "OpenRCT2",
+      "version": "0.4.2",
+      "date": "2022-10-05",
+      "category": "fix",
+      "section": null,
+      "text": "[#17535] Multiplayer desync when placing rides with scenery.",
+      "html": "[#17535] <mark>Multiplayer</mark> <mark>desync</mark> when placing rides with scenery.",
+      "score": 10.734828
+     },
+     {
+      "game": "OpenRCT2",
+      "version": "0.5.3",
+      "date": "2026-07-05",
+      "category": "fix",
+      "section": null,
+      "text": "[#26605] Desync when placing a track design in multiplayer.",
+      "html": "[#26605] <mark>Desync</mark> when placing a track design in <mark>multiplayer</mark>.",
+      "score": 10.326682
+     },
+     {
+      "game": "OpenRCT2",
+      "version": "0.4.27",
+      "date": "2025-10-04",
+      "category": "fix",
+      "section": null,
+      "text": "[#25173] Desync when placing a park entrance in multiplayer.",
+      "html": "[#25173] <mark>Desync</mark> when placing a park entrance in <mark>multiplayer</mark>.",
+      "score": 10.326682
+     },
+     {
+      "game": "OpenRCT2",
+      "version": "0.4.17",
+      "date": "2024-12-08",
+      "category": "fix",
+      "section": null,
+      "text": "[#23206] Multiplayer desyncs when FPS is uncapped.",
+      "html": "[#23206] <mark>Multiplayer</mark> <mark>desyncs</mark> when FPS is uncapped.",
+      "score": 10.107851
+     },
+     {
+      "game": "OpenRCT2",
+      "version": "0.4.28",
+      "date": "2025-11-01",
+      "category": "fix",
+      "section": null,
+      "text": "[#20486] Multiplayer desync when placing track designs without any scenery.",
+      "html": "[#20486] <mark>Multiplayer</mark> <mark>desync</mark> when placing track designs without any scenery.",
+      "score": 9.948437
+     },
+     {
+      "game": "OpenTTD",
+      "version": "0.4.0",
+      "date": "2005-05-15",
+      "category": "feature",
+      "section": null,
+      "text": "Improved multiplayer. More console options, less desyncs and more fun",
+      "html": "Improved <mark>multiplayer</mark>. More console options, less <mark>desyncs</mark> and more fun",
+      "score": 8.99716
+     },
+     {
+      "game": "OpenRCT2",
+      "version": "0.3.5",
+      "date": "2021-11-06",
+      "category": "fix",
+      "section": null,
+      "text": "[#15289] Unexpected behavior with duplicated banners which also caused desyncs in multiplayer.",
+      "html": "[#15289] Unexpected behavior with duplicated banners which also caused <mark>desyncs</mark> in <mark>multiplayer</mark>.",
+      "score": 8.38305
+     },
+     {
+      "game": "OpenTTD",
+      "version": "0.4.8-RC1",
+      "date": "2006-06-28",
+      "category": "fix",
+      "section": null,
+      "text": "[NPF] Do not mark tiles when debugging in multiplayer, this will cause desyncs",
+      "html": "[NPF] Do not mark tiles when debugging in <mark>multiplayer</mark>, this will cause <mark>desyncs</mark>",
+      "score": 8.106396
+     },
+     {
+      "game": "OpenRCT2",
+      "version": "0.4.30",
+      "date": "2026-01-04",
+      "category": "fix",
+      "section": null,
+      "text": "[#25569] Placing park entrances in multiplayer does not show for other players, causing desyncs.",
+      "html": "[#25569] Placing park entrances in <mark>multiplayer</mark> does not show for other players, causing <mark>desyncs</mark>.",
+      "score": 7.847417
+     },
+     {
+      "game": "OpenTTD",
+      "version": "0.5.0-RC1",
+      "date": "2006-12-21",
+      "category": "fix",
+      "section": null,
+      "text": "Callback not executed for non-player based patch changes in multiplayer for all clients; possible desync issue (r7190)",
+      "html": "Callback not executed for non-player based patch changes in <mark>multiplayer</mark> for all clients; possible <mark>desync</mark> issue (r7190)",
+      "score": 7.6939282
+     }
+    ],
+    "facets": {
+     "games": {
+      "OpenRCT2": 7,
+      "OpenTTD": 5
+     },
+     "categories": {
+      "fix": 11,
+      "feature": 1
+     },
+     "years": {
+      "2004": 0,
+      "2005": 1,
+      "2006": 2,
+      "2007": 0,
+      "2008": 0,
+      "2009": 0,
+      "2010": 1,
+      "2011": 0,
+      "2012": 0,
+      "2013": 0,
+      "2014": 1,
+      "2015": 0,
+      "2016": 0,
+      "2017": 0,
+      "2018": 0,
+      "2019": 0,
+      "2020": 0,
+      "2021": 1,
+      "2022": 1,
+      "2023": 0,
+      "2024": 1,
+      "2025": 2,
+      "2026": 2
+     }
+    },
+    "did_you_mean": "multiplayer desync"
+   }
+  },
+  {
+   "label": "The same typo with typos not allowed",
+   "request": {
+    "q": "multipalyer desync",
+    "fuzzy": false
+   },
+   "response": {
+    "query": "multipalyer desync",
+    "params": {
+     "fuzzy": false,
+     "sort": "relevance"
+    },
+    "total": 0,
+    "took_ms": 5,
+    "wall_ms": 9.9,
+    "hits": [],
+    "facets": {
+     "games": {},
+     "categories": {},
+     "years": {
+      "2004": 0,
+      "2005": 0,
+      "2006": 0,
+      "2007": 0,
+      "2008": 0,
+      "2009": 0,
+      "2010": 0,
+      "2011": 0,
+      "2012": 0,
+      "2013": 0,
+      "2014": 0,
+      "2015": 0,
+      "2016": 0,
+      "2017": 0,
+      "2018": 0,
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+     }
+    },
+    "did_you_mean": "multiplayer desync"
+   }
+  },
+  {
+   "label": "Trams in OpenTTD, 2007 to 2009",
+   "request": {
+    "q": "tram",
+    "game": [
+     "OpenTTD"
+    ],
+    "from": 2007,
+    "to": 2009
+   },
+   "response": {
+    "query": "tram",
+    "params": {
+     "games": [
+      "OpenTTD"
+     ],
+     "year_from": 2007,
+     "year_to": 2009,
+     "fuzzy": true,
+     "sort": "relevance"
+    },
+    "total": 17,
+    "took_ms": 3,
+    "wall_ms": 8.3,
+    "hits": [
+     {
+      "game": "OpenTTD",
+      "version": "0.6.0-beta1",
+      "date": "2007-11-18",
+      "category": "feature",
+      "section": null,
+      "text": "Support for trams (r9923)",
+      "html": "Support for <mark>trams</mark> (r9923)",
+      "score": 60.527596
+     },
+     {
+      "game": "OpenTTD",
+      "version": "0.6.0-beta4",
+      "date": "2008-02-18",
+      "category": "fix",
+      "section": null,
+      "text": "Allow building drive-through road/tram stops at road/tram track that has no owner (r11944)",
+      "html": "Allow building drive-through road/<mark>tram</mark> stops at road/<mark>tram</mark> track that has no owner (r11944)",
+      "score": 56.22129
+     },
+     {
+      "game": "OpenTTD",
+      "version": "0.6.1-RC1",
+      "date": "2008-04-26",
+      "category": "fix",
+      "section": null,
+      "text": "Remove trams from savegames saved in OpenTTD without tram support, it is better than to simply crash [FS#1953] (r12904)",
+      "html": "Remove <mark>trams</mark> from savegames saved in OpenTTD without <mark>tram</mark> support, it is better than to simply crash [FS#1953] (r12904)",
+      "score": 53.27126
+     },
+     {
+      "game": "OpenTTD",
+      "version": "0.6.0-beta3",
+      "date": "2008-01-16",
+      "category": "fix",
+      "section": null,
+      "text": "There were still some cases where one could not build a tram track, but the tram could become blocked [FS#1525] (r11621)",
+      "html": "There were still some cases where one could not build a <mark>tram</mark> track, but the <mark>tram</mark> could become blocked [FS#1525] (r11621)",
+      "score": 50.629818
+     },
+     {
+      "game": "OpenTTD",
+      "version": "0.6.0-beta2",
+      "date": "2007-12-09",
+      "category": "fix",
+      "section": null,
+      "text": "Assertion when tram reversed at a station [FS#1485] (r11524)",
+      "html": "Assertion when <mark>tram</mark> reversed at a station [FS#1485] (r11524)",
+      "score": 48.203384
+     },
+     {
+      "game": "OpenTTD",
+      "version": "0.7.0-beta2",
+      "date": "2009-03-10",
+      "category": "feature",
+      "section": null,
+      "text": "Allow building road stops on road/tram tracks of competitors (r15601)",
+      "html": "Allow building road stops on road/<mark>tram</mark> tracks of competitors (r15601)",
+      "score": 46.130817
+     },
+     {
+      "game": "OpenTTD",
+      "version": "0.6.0-beta4",
+      "date": "2008-02-18",
+      "category": "fix",
+      "section": null,
+      "text": "Teach NPF where road vehicles and trams can reverse (r12058)",
+      "html": "Teach NPF where road vehicles and <mark>trams</mark> can reverse (r12058)",
+      "score": 44.76627
+     },
+     {
+      "game": "OpenTTD",
+      "version": "0.6.0-beta4",
+      "date": "2008-02-18",
+      "category": "fix",
+      "section": null,
+      "text": "Do not allow adding tram to rail-road crossing when there is a vehicle on it (r12138)",
+      "html": "Do not allow adding <mark>tram</mark> to rail-road crossing when there is a vehicle on it (r12138)",
+      "score": 43.366554
+     },
+     {
+      "game": "OpenTTD",
+      "version": "0.6.0-RC1",
+      "date": "2008-03-26",
+      "category": "fix",
+      "section": null,
+      "text": "Trams failing to turn on bridge heads/tunnel entrances [FS#1851] (r123890)",
+      "html": "<mark>Trams</mark> failing to turn on bridge heads/tunnel entrances [FS#1851] (r123890)",
+      "score": 42.749207
+     },
+     {
+      "game": "OpenTTD",
+      "version": "0.6.0-beta4",
+      "date": "2008-02-18",
+      "category": "fix",
+      "section": null,
+      "text": "Teach YAPF where trams can reverse, and where not [FS#1702] (r12035)",
+      "html": "Teach YAPF where <mark>trams</mark> can reverse, and where not [FS#1702] (r12035)",
+      "score": 42.749207
+     }
+    ],
+    "facets": {
+     "games": {
+      "OpenTTD": 17
+     },
+     "categories": {
+      "fix": 14,
+      "feature": 3
+     },
+     "years": {
+      "2004": 0,
+      "2005": 0,
+      "2006": 0,
+      "2007": 4,
+      "2008": 11,
+      "2009": 2,
+      "2010": 0,
+      "2011": 0,
+      "2012": 0,
+      "2013": 0,
+      "2014": 0,
+      "2015": 0,
+      "2016": 0,
+      "2017": 0,
+      "2018": 0,
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 0,
+      "2025": 0,
+      "2026": 0
+     }
+    },
+    "did_you_mean": null
+   }
+  },
+  {
+   "label": "Crashes when saving, fixes only",
+   "request": {
+    "q": "crash when saving",
+    "category": [
+     "fix"
+    ]
+   },
+   "response": {
+    "query": "crash when saving",
+    "params": {
+     "categories": [
+      "fix"
+     ],
+     "fuzzy": true,
+     "sort": "relevance"
+    },
+    "total": 35,
+    "took_ms": 7,
+    "wall_ms": 13.5,
+    "hits": [
+     {
+      "game": "OpenTTD",
+      "version": "13.2",
+      "date": "2023-06-10",
+      "category": "fix",
+      "section": null,
+      "text": "[Emscripten] Crash when saving games (#10758)",
+      "html": "[Emscripten] <mark>Crash</mark> <mark>when</mark> <mark>saving</mark> games (#10758)",
+      "score": 80.0218
+     },
+     {
+      "game": "OpenRCT2",
+      "version": "0.1.2",
+      "date": "2018-03-18",
+      "category": "fix",
+      "section": null,
+      "text": "[#5838] Crash when saving very large track designs.",
+      "html": "[#5838] <mark>Crash</mark> <mark>when</mark> <mark>saving</mark> very large track designs.",
+      "score": 72.793434
+     },
+     {
+      "game": "OpenLoco",
+      "version": "22.03",
+      "date": "2022-03-08",
+      "category": "fix",
+      "section": null,
+      "text": "[#1325] Crash when saving second loaded scenario of a playthrough.",
+      "html": "[#1325] <mark>Crash</mark> <mark>when</mark> <mark>saving</mark> second loaded scenario of a playthrough.",
+      "score": 71.956215
+     },
+     {
+      "game": "OpenLoco",
+      "version": "21.10",
+      "date": "2021-10-17",
+      "category": "fix",
+      "section": null,
+      "text": "[#1218] Crash when saving landscapes or scenarios in the scenario editor.",
+      "html": "[#1218] <mark>Crash</mark> <mark>when</mark> <mark>saving</mark> landscapes or scenarios in the scenario editor.",
+      "score": 71.581985
+     },
+     {
+      "game": "OpenTTD",
+      "version": "14.0-beta1",
+      "date": "2024-02-03",
+      "category": "fix",
+      "section": null,
+      "text": "Don't crash when saving a crashlog save with no main window open (#11586)",
+      "html": "Don't <mark>crash</mark> <mark>when</mark> <mark>saving</mark> a crashlog <mark>save</mark> with no main window open (#11586)",
+      "score": 69.80817
+     },
+     {
+      "game": "Warzone 2100",
+      "version": "0.2.1",
+      "date": "2005-07-16",
+      "category": "fix",
+      "section": null,
+      "text": "Fixed crash when saving without any available sound device.",
+      "html": "Fixed <mark>crash</mark> <mark>when</mark> <mark>saving</mark> without any available sound device.",
+      "score": 69.64902
+     },
+     {
+      "game": "OpenTTD",
+      "version": "0.7.0-beta2",
+      "date": "2009-03-10",
+      "category": "fix",
+      "section": null,
+      "text": "Crash when saving a preset with unknown NewGRFs [FS#2646] (r15561)",
+      "html": "<mark>Crash</mark> <mark>when</mark> <mark>saving</mark> a preset with unknown NewGRFs [FS#2646] (r15561)",
+      "score": 68.87209
+     },
+     {
+      "game": "OpenTTD",
+      "version": "14.0-RC2",
+      "date": "2024-03-16",
+      "category": "fix",
+      "section": null,
+      "text": "[Script] Don't crash when emergency saving (#12138)",
+      "html": "[Script] Don't <mark>crash</mark> <mark>when</mark> emergency <mark>saving</mark> (#12138)",
+      "score": 64.11959
+     },
+     {
+      "game": "OpenTTD",
+      "version": "1.10.0-RC1",
+      "date": "2020-02-09",
+      "category": "fix",
+      "section": null,
+      "text": "Fix crash when loading save from 1.7.2 (#7892)",
+      "html": "Fix <mark>crash</mark> <mark>when</mark> loading <mark>save</mark> from 1.7.2 (#7892)",
+      "score": 49.44362
+     },
+     {
+      "game": "OpenTTD",
+      "version": "16.0-beta1",
+      "date": "2026-06-25",
+      "category": "fix",
+      "section": null,
+      "text": "Crash when loading crash save with no viewport coordinates (#15550)",
+      "html": "<mark>Crash</mark> <mark>when</mark> loading <mark>crash</mark> <mark>save</mark> with no viewport coordinates (#15550)",
+      "score": 46.664307
+     }
+    ],
+    "facets": {
+     "games": {
+      "OpenTTD": 12,
+      "Warzone 2100": 8,
+      "OpenLoco": 7,
+      "OpenRCT2": 7,
+      "FreeOrion": 1
+     },
+     "categories": {
+      "fix": 35
+     },
+     "years": {
+      "2004": 0,
+      "2005": 1,
+      "2006": 0,
+      "2007": 0,
+      "2008": 2,
+      "2009": 2,
+      "2010": 1,
+      "2011": 1,
+      "2012": 0,
+      "2013": 0,
+      "2014": 0,
+      "2015": 1,
+      "2016": 0,
+      "2017": 0,
+      "2018": 1,
+      "2019": 4,
+      "2020": 5,
+      "2021": 3,
+      "2022": 1,
+      "2023": 1,
+      "2024": 6,
+      "2025": 2,
+      "2026": 4
+     }
+    },
+    "did_you_mean": null
+   }
+  },
+  {
+   "label": "A typo: rolercoaster",
+   "request": {
+    "q": "rolercoaster"
+   },
+   "response": {
+    "query": "rolercoaster",
+    "params": {
+     "fuzzy": true,
+     "sort": "relevance"
+    },
+    "total": 12,
+    "took_ms": 10,
+    "wall_ms": 14.4,
+    "hits": [
+     {
+      "game": "OpenRCT2",
+      "version": "0.4.3",
+      "date": "2022-12-14",
+      "category": "change",
+      "section": null,
+      "text": "[#18591] Order RollerCoaster Tycoon 2 scenarios by difficulty.",
+      "html": "[#18591] Order <mark>RollerCoaster</mark> Tycoon 2 scenarios by difficulty.",
+      "score": 7.634437
+     },
+     {
+      "game": "OpenRCT2",
+      "version": "0.3.3",
+      "date": "2021-03-13",
+      "category": "feature",
+      "section": null,
+      "text": "[#13614] Add terrain surfaces from RollerCoaster Tycoon 1.",
+      "html": "[#13614] Add terrain surfaces from <mark>RollerCoaster</mark> Tycoon 1.",
+      "score": 7.634437
+     },
+     {
+      "game": "OpenRCT2",
+      "version": "0.1.0",
+      "date": "2017-07-12",
+      "category": "fix",
+      "section": null,
+      "text": "[#3681] Steel Twister rollercoaster always shows all track designs.",
+      "html": "[#3681] Steel Twister <mark>rollercoaster</mark> always shows all track designs.",
+      "score": 7.34417
+     },
+     {
+      "game": "OpenRCT2",
+      "version": "0.5.0",
+      "date": "2026-04-12",
+      "category": "feature",
+      "section": null,
+      "text": "[#26178] Port of the Spinning Cars from RollerCoaster Tycoon 1.",
+      "html": "[#26178] Port of the Spinning Cars from <mark>RollerCoaster</mark> Tycoon 1.",
+      "score": 7.0751677
+     },
+     {
+      "game": "OpenRCT2",
+      "version": "0.4.2",
+      "date": "2022-10-05",
+      "category": "feature",
+      "section": null,
+      "text": "[#6570, #10860, #17929] Fully support RollerCoaster Tycoon Classic as a RCT2 base install path.",
+      "html": "[#6570, #10860, #17929] Fully support <mark>RollerCoaster</mark> Tycoon Classic as a RCT2 base install path.",
+      "score": 6.171036
+     },
+     {
+      "game": "OpenRCT2",
+      "version": "0.5.6",
+      "date": "2026-10-10",
+      "category": "fix",
+      "section": null,
+      "text": "[#25400] The Inverted Flying RollerCoaster draws upright Twister track pieces for pieces it doesn’t have.",
+      "html": "[#25400] The Inverted Flying <mark>RollerCoaster</mark> draws upright Twister track pieces for pieces it doesn’t have.",
+      "score": 5.979991
+     },
+     {
+      "game": "OpenRCT2",
+      "version": "0.4.16",
+      "date": "2024-11-03",
+      "category": "fix",
+      "section": null,
+      "text": "[#22921] Wooden RollerCoaster flat to steep railings appear in front of track in front of them.",
+      "html": "[#22921] Wooden <mark>RollerCoaster</mark> flat to steep railings appear in front of track in front of them.",
+      "score": 5.80042
+     },
+     {
+      "game": "OpenRCT2",
+      "version": "0.0.2-beta",
+      "date": "2015-06-21",
+      "category": "feature",
+      "section": null,
+      "text": "Title sequence music can now be disabled or changed to the RollerCoaster Tycoon 1 theme music.",
+      "html": "Title sequence music can now be disabled or changed to the <mark>RollerCoaster</mark> Tycoon 1 theme music.",
+      "score": 5.80042
+     },
+     {
+      "game": "OpenRCT2",
+      "version": "0.4.23",
+      "date": "2025-06-07",
+      "category": "change",
+      "section": null,
+      "text": "[#24362] The Windows installer now prevents installing to the same folder as RollerCoaster Tycoon 2 or Classic.",
+      "html": "[#24362] The Windows installer now prevents installing to the same folder as <mark>RollerCoaster</mark> Tycoon 2 or Classic.",
+      "score": 5.631319
+     },
+     {
+      "game": "OpenRCT2",
+      "version": "0.4.2",
+      "date": "2022-10-05",
+      "category": "feature",
+      "section": null,
+      "text": "[objects#209] Add the Steel Roller Coaster train and 2-across Inverted Train from RollerCoaster Tycoon 1.",
+      "html": "[objects#209] Add the Steel Roller Coaster train and 2-across Inverted Train from <mark>RollerCoaster</mark> Tycoon 1.",
+      "score": 5.631319
+     }
+    ],
+    "facets": {
+     "games": {
+      "OpenRCT2": 12
+     },
+     "categories": {
+      "feature": 6,
+      "change": 3,
+      "fix": 3
+     },
+     "years": {
+      "2004": 0,
+      "2005": 0,
+      "2006": 0,
+      "2007": 0,
+      "2008": 0,
+      "2009": 0,
+      "2010": 0,
+      "2011": 0,
+      "2012": 0,
+      "2013": 0,
+      "2014": 0,
+      "2015": 2,
+      "2016": 0,
+      "2017": 1,
+      "2018": 0,
+      "2019": 0,
+      "2020": 0,
+      "2021": 1,
+      "2022": 3,
+      "2023": 0,
+      "2024": 1,
+      "2025": 1,
+      "2026": 3
+     }
+    },
+    "did_you_mean": "rollercoaster"
+   }
+  },
+  {
+   "label": "Pathfinding, newest first",
+   "request": {
+    "q": "pathfinding",
+    "sort": "newest"
+   },
+   "response": {
+    "query": "pathfinding",
+    "params": {
+     "fuzzy": true,
+     "sort": "newest"
+    },
+    "total": 60,
+    "took_ms": 8,
+    "wall_ms": 14.1,
+    "hits": [
+     {
+      "game": "OpenTTD",
+      "version": "15.0-RC1",
+      "date": "2025-12-07",
+      "category": "change",
+      "section": null,
+      "text": "Add lock penalty to ship pathfinder (#14603)",
+      "html": "Add lock penalty to ship <mark>pathfinder</mark> (#14603)",
+      "score": 46.241997
+     },
+     {
+      "game": "OpenTTD",
+      "version": "15.0-beta1",
+      "date": "2024-12-24",
+      "category": "removal",
+      "section": null,
+      "text": "NPF and pathfinder change settings (#12209)",
+      "html": "NPF and <mark>pathfinder</mark> change settings (#12209)",
+      "score": 48.72215
+     },
+     {
+      "game": "OpenRCT2",
+      "version": "0.4.15",
+      "date": "2024-10-06",
+      "category": "fix",
+      "section": null,
+      "text": "[#7672] Wide path status is set to all ‘wide’ paths, instead of only a quarter, impeding pathfinding.",
+      "html": "[#7672] Wide path status is set to all ‘wide’ paths, instead of only a quarter, impeding <mark>pathfinding</mark>.",
+      "score": 39.697918
+     },
+     {
+      "game": "OpenTTD",
+      "version": "14.1",
+      "date": "2024-05-03",
+      "category": "fix",
+      "section": null,
+      "text": "Ships could get lost due to pathfinder not considering reversing in some cases (#12474)",
+      "html": "Ships could get lost due to <mark>pathfinder</mark> not considering reversing in some cases (#12474)",
+      "score": 36.860306
+     },
+     {
+      "game": "OpenTTD",
+      "version": "14.0-RC2",
+      "date": "2024-03-16",
+      "category": "fix",
+      "section": null,
+      "text": "Ship pathfinder causes crash when ship is already at destination (#12238)",
+      "html": "Ship <mark>pathfinder</mark> causes crash when ship is already at destination (#12238)",
+      "score": 40.11582
+     },
+     {
+      "game": "OpenTTD",
+      "version": "14.0-RC1",
+      "date": "2024-02-18",
+      "category": "fix",
+      "section": null,
+      "text": "Ship pathfinder always returns a valid trackdir if one is available (#12031)",
+      "html": "Ship <mark>pathfinder</mark> always returns a valid trackdir if one is available (#12031)",
+      "score": 40.11582
+     },
+     {
+      "game": "OpenTTD",
+      "version": "14.0-beta1",
+      "date": "2024-02-03",
+      "category": "feature",
+      "section": null,
+      "text": "Region-based pathfinder for ships (#10543)",
+      "html": "Region-based <mark>pathfinder</mark> for ships (#10543)",
+      "score": 48.72215
+     },
+     {
+      "game": "OpenTTD",
+      "version": "13.0-beta1",
+      "date": "2022-10-31",
+      "category": "fix",
+      "section": null,
+      "text": "Prevent more useless pathfinder run for blocked vehicles (#9917)",
+      "html": "Prevent more useless <mark>pathfinder</mark> run for blocked vehicles (#9917)",
+      "score": 41.969193
+     },
+     {
+      "game": "OpenTTD",
+      "version": "12.0-RC1",
+      "date": "2021-09-25",
+      "category": "fix",
+      "section": null,
+      "text": "Ships always tried to avoid docking tiles when pathfinding (even if nothing was on them) (#9522)",
+      "html": "Ships always tried to avoid docking tiles when <mark>pathfinding</mark> (even if nothing was on them) (#9522)",
+      "score": 41.195667
+     },
+     {
+      "game": "OpenTTD",
+      "version": "12.0-beta1",
+      "date": "2021-08-15",
+      "category": "fix",
+      "section": null,
+      "text": "Encountering two-way red signals could prune unrelated Pathfinder branches (#9271)",
+      "html": "Encountering two-way red signals could prune unrelated <mark>Pathfinder</mark> branches (#9271)",
+      "score": 36.860306
+     }
+    ],
+    "facets": {
+     "games": {
+      "OpenTTD": 43,
+      "OpenRCT2": 9,
+      "Warzone 2100": 8
+     },
+     "categories": {
+      "fix": 41,
+      "feature": 10,
+      "change": 8,
+      "removal": 1
+     },
+     "years": {
+      "2004": 5,
+      "2005": 1,
+      "2006": 5,
+      "2007": 2,
+      "2008": 0,
+      "2009": 3,
+      "2010": 5,
+      "2011": 4,
+      "2012": 9,
+      "2013": 0,
+      "2014": 0,
+      "2015": 1,
+      "2016": 1,
+      "2017": 2,
+      "2018": 2,
+      "2019": 4,
+      "2020": 1,
+      "2021": 7,
+      "2022": 1,
+      "2023": 0,
+      "2024": 6,
+      "2025": 1,
+      "2026": 0
+     }
+    },
+    "did_you_mean": null
+   }
+  },
+  {
+   "label": "A typo: artilery range, Warzone 2100",
+   "request": {
+    "q": "artilery range",
+    "game": [
+     "Warzone 2100"
+    ]
+   },
+   "response": {
+    "query": "artilery range",
+    "params": {
+     "games": [
+      "Warzone 2100"
+     ],
+     "fuzzy": true,
+     "sort": "relevance"
+    },
+    "total": 4,
+    "took_ms": 8,
+    "wall_ms": 12.9,
+    "hits": [
+     {
+      "game": "Warzone 2100",
+      "version": "2.1_beta4",
+      "date": "2008-07-19",
+      "category": "change",
+      "section": "Balancing (Multiplayer Only)",
+      "text": "Mini-Rocket Artillery short range accuracy increased by 10%, long range accuracy decreased by 15%.",
+      "html": "Mini-Rocket <mark>Artillery</mark> short <mark>range</mark> accuracy increased by 10%, long <mark>range</mark> accuracy decreased by 15%.",
+      "score": 11.42445
+     },
+     {
+      "game": "Warzone 2100",
+      "version": "2.1_beta4",
+      "date": "2008-07-19",
+      "category": "change",
+      "section": "Balancing (Multiplayer Only)",
+      "text": "Range of Mini-Rocket Artillery increased from 7.5 tiles to 8.5 tiles.",
+      "html": "<mark>Range</mark> of Mini-Rocket <mark>Artillery</mark> increased from 7.5 tiles to 8.5 tiles.",
+      "score": 10.538869
+     },
+     {
+      "game": "Warzone 2100",
+      "version": "2.2.0",
+      "date": "2009-05-31",
+      "category": "fix",
+      "section": "General",
+      "text": "Angel missile no longer obsoletes long-range artillery, Ripple Rockets no longer autoupgrades to Archie, and Mortar Fast Loader requires Mortar Rapid Loader Mk3",
+      "html": "Angel missile no longer obsoletes long-<mark>range</mark> <mark>artillery</mark>, Ripple Rockets no longer autoupgrades to Archie, and Mortar Fast Loader requires Mortar Rapid Loader Mk3",
+      "score": 7.4768367
+     },
+     {
+      "game": "Warzone 2100",
+      "version": "4.5.0-beta1",
+      "date": "2024-06-23",
+      "category": "change",
+      "section": "Campaign",
+      "text": "Buff Wheels speed and reduce cost and build time; Experiment with new rank thresholds based off the originals; Fix Gauss Cannon modifier and make it penetrate; Base Heavy Gunner off Heavy Cannon after feedback; AA buffs; Pepperpot becomes way stronger than long range artillery; Increase MRP HP (commit:4424f877be89401642acc14bd0b7e486128afb03, #3881);",
+      "html": "Buff Wheels speed and reduce cost and build time; Experiment with new rank thresholds based off the originals; Fix Gauss Cannon modifier and make it penetrate; Base Heavy Gunner off Heavy Cannon after feedback; AA buffs; Pepperpot becomes way stronger than long <mark>range</mark> <mark>artillery</mark>; Increase MRP HP (commit:4424f877be89401642acc14bd0b7e486128afb03, #3881);",
+      "score": 4.588376
+     }
+    ],
+    "facets": {
+     "games": {
+      "Warzone 2100": 4
+     },
+     "categories": {
+      "change": 3,
+      "fix": 1
+     },
+     "years": {
+      "2004": 0,
+      "2005": 0,
+      "2006": 0,
+      "2007": 0,
+      "2008": 2,
+      "2009": 1,
+      "2010": 0,
+      "2011": 0,
+      "2012": 0,
+      "2013": 0,
+      "2014": 0,
+      "2015": 0,
+      "2016": 0,
+      "2017": 0,
+      "2018": 0,
+      "2019": 0,
+      "2020": 0,
+      "2021": 0,
+      "2022": 0,
+      "2023": 0,
+      "2024": 1,
+      "2025": 0,
+      "2026": 0
+     }
+    },
+    "did_you_mean": "artillery range"
+   }
+  },
+  {
+   "label": "A typo: screnshot, new features only",
+   "request": {
+    "q": "screnshot",
+    "category": [
+     "feature"
+    ]
+   },
+   "response": {
+    "query": "screnshot",
+    "params": {
+     "categories": [
+      "feature"
+     ],
+     "fuzzy": true,
+     "sort": "relevance"
+    },
+    "total": 27,
+    "took_ms": 8,
+    "wall_ms": 13.8,
+    "hits": [
+     {
+      "game": "OpenTTD",
+      "version": "1.11.0-RC1",
+      "date": "2021-03-14",
+      "category": "feature",
+      "section": null,
+      "text": "Allow custom width/height of screenshot and making heightmap screenshots via console (#8804)",
+      "html": "Allow custom width/height of <mark>screenshot</mark> and making heightmap <mark>screenshots</mark> via console (#8804)",
+      "score": 9.697143
+     },
+     {
+      "game": "OpenTTD",
+      "version": "1.10.0-RC1",
+      "date": "2020-02-09",
+      "category": "feature",
+      "section": null,
+      "text": "Minimap screenshot type (#7817)",
+      "html": "Minimap <mark>screenshot</mark> type (#7817)",
+      "score": 7.356929
+     },
+     {
+      "game": "OpenTTD",
+      "version": "0.3.0",
+      "date": "2004-04-14",
+      "category": "feature",
+      "section": null,
+      "text": "PNG, PCX screenshot support",
+      "html": "PNG, PCX <mark>screenshot</mark> support",
+      "score": 7.356929
+     },
+     {
+      "game": "OpenTTD",
+      "version": "1.1.0-beta1",
+      "date": "2010-12-24",
+      "category": "feature",
+      "section": null,
+      "text": "A new screenshot type that makes a zoomed-in screenshot of the visible viewport [FS#3973] (r20508)",
+      "html": "A new <mark>screenshot</mark> type that makes a zoomed-in <mark>screenshot</mark> of the visible viewport [FS#3973] (r20508)",
+      "score": 6.583174
+     },
+     {
+      "game": "OpenRCT2",
+      "version": "0.4.24",
+      "date": "2025-07-05",
+      "category": "feature",
+      "section": null,
+      "text": "[#24662] Add optional screenshot argument for Z coord.",
+      "html": "[#24662] Add optional <mark>screenshot</mark> argument for Z coord.",
+      "score": 6.193846
+     },
+     {
+      "game": "OpenRCT2",
+      "version": "0.3.5",
+      "date": "2021-11-06",
+      "category": "feature",
+      "section": null,
+      "text": "[#15143] Added a shortcut key for Giant Screenshot.",
+      "html": "[#15143] Added a shortcut key for Giant <mark>Screenshot</mark>.",
+      "score": 6.193846
+     },
+     {
+      "game": "OpenTTD",
+      "version": "1.3.0-beta1",
+      "date": "2012-12-24",
+      "category": "feature",
+      "section": null,
+      "text": "Separate subdirectory for screenshots (r24804)",
+      "html": "Separate subdirectory for <mark>screenshots</mark> (r24804)",
+      "score": 6.148663
+     },
+     {
+      "game": "OpenTTD",
+      "version": "13.0-beta1",
+      "date": "2022-10-31",
+      "category": "feature",
+      "section": null,
+      "text": "Add/extend console commands to enable screenshot automation (#9771)",
+      "html": "Add/extend console commands to enable <mark>screenshot</mark> automation (#9771)",
+      "score": 5.958352
+     },
+     {
+      "game": "OpenTTD",
+      "version": "0.4.5",
+      "date": "2006-01-31",
+      "category": "feature",
+      "section": null,
+      "text": "Calculate proportions of non-square giant screenshot correctly (r2963)",
+      "html": "Calculate proportions of non-square giant <mark>screenshot</mark> correctly (r2963)",
+      "score": 5.958352
+     },
+     {
+      "game": "OpenTTD",
+      "version": "1.10.0-RC1",
+      "date": "2020-02-09",
+      "category": "feature",
+      "section": null,
+      "text": "Separate window for taking screenshots (#7550)",
+      "html": "Separate window for taking <mark>screenshots</mark> (#7550)",
+      "score": 5.884789
+     }
+    ],
+    "facets": {
+     "games": {
+      "OpenTTD": 15,
+      "OpenRCT2": 9,
+      "OpenLoco": 2,
+      "Warzone 2100": 1
+     },
+     "categories": {
+      "feature": 27
+     },
+     "years": {
+      "2004": 1,
+      "2005": 0,
+      "2006": 2,
+      "2007": 1,
+      "2008": 0,
+      "2009": 2,
+      "2010": 2,
+      "2011": 0,
+      "2012": 3,
+      "2013": 0,
+      "2014": 0,
+      "2015": 1,
+      "2016": 0,
+      "2017": 0,
+      "2018": 0,
+      "2019": 1,
+      "2020": 3,
+      "2021": 3,
+      "2022": 3,
+      "2023": 0,
+      "2024": 0,
+      "2025": 4,
+      "2026": 1
+     }
+    },
+    "did_you_mean": "screenshot"
+   }
+  },
+  {
+   "label": "Everything, newest first",
+   "request": {
+    "q": "",
+    "sort": "newest"
+   },
+   "response": {
+    "query": "",
+    "params": {
+     "fuzzy": true,
+     "sort": "newest"
+    },
+    "total": 16691,
+    "took_ms": 4,
+    "wall_ms": 8.3,
+    "hits": [
+     {
+      "game": "OpenRCT2",
+      "version": "0.5.8",
+      "date": "2026-12-06",
+      "category": "feature",
+      "section": null,
+      "text": "[#26845] Terrain surface and edge styles can now be picked from existing map tiles.",
+      "html": null,
+      "score": 1.0
+     },
+     {
+      "game": "OpenRCT2",
+      "version": "0.5.8",
+      "date": "2026-12-06",
+      "category": "feature",
+      "section": null,
+      "text": "[#27275] [Plugin] Expose ducks in scripting.",
+      "html": null,
+      "score": 1.0
+     },
+     {
+      "game": "OpenRCT2",
+      "version": "0.5.8",
+      "date": "2026-12-06",
+      "category": "feature",
+      "section": null,
+      "text": "[#27404] Add Irish translation.",
+      "html": null,
+      "score": 1.0
+     },
+     {
+      "game": "OpenRCT2",
+      "version": "0.5.8",
+      "date": "2026-12-06",
+      "category": "feature",
+      "section": null,
+      "text": "[#27420] CLI command to create a screenshot of a track design.",
+      "html": null,
+      "score": 1.0
+     },
+     {
+      "game": "OpenRCT2",
+      "version": "0.5.8",
+      "date": "2026-12-06",
+      "category": "feature",
+      "section": null,
+      "text": "[#27442] [Plugin] Add script API for playing audio.",
+      "html": null,
+      "score": 1.0
+     },
+     {
+      "game": "OpenRCT2",
+      "version": "0.5.8",
+      "date": "2026-12-06",
+      "category": "change",
+      "section": null,
+      "text": "[#14778] Free and half-price entries are no longer offered when park admission is free.",
+      "html": null,
+      "score": 1.0
+     },
+     {
+      "game": "OpenRCT2",
+      "version": "0.5.8",
+      "date": "2026-12-06",
+      "category": "change",
+      "section": null,
+      "text": "[#27279] Exposed RideSetVisibilityAction and ScenerySetRestrictedAction to script API.",
+      "html": null,
+      "score": 1.0
+     },
+     {
+      "game": "OpenRCT2",
+      "version": "0.5.8",
+      "date": "2026-12-06",
+      "category": "change",
+      "section": null,
+      "text": "[#27357] Set up .td4, .td6 and .td7 file associations on Linux.",
+      "html": null,
+      "score": 1.0
+     },
+     {
+      "game": "OpenRCT2",
+      "version": "0.5.8",
+      "date": "2026-12-06",
+      "category": "change",
+      "section": null,
+      "text": "[#27388] Add sprite font glyph for the Tironian et (⁊).",
+      "html": null,
+      "score": 1.0
+     },
+     {
+      "game": "OpenRCT2",
+      "version": "0.5.8",
+      "date": "2026-12-06",
+      "category": "change",
+      "section": null,
+      "text": "[#27407] Fewer cache misses in the game update and paint setup.",
+      "html": null,
+      "score": 1.0
+     }
+    ],
+    "facets": {
+     "games": {
+      "OpenTTD": 7022,
+      "Warzone 2100": 3831,
+      "OpenRCT2": 2778,
+      "FreeOrion": 2377,
+      "OpenLoco": 683
+     },
+     "categories": {
+      "fix": 8986,
+      "change": 4209,
+      "feature": 3345,
+      "removal": 151
+     },
+     "years": {
+      "2004": 633,
+      "2005": 272,
+      "2006": 501,
+      "2007": 466,
+      "2008": 621,
+      "2009": 899,
+      "2010": 1269,
+      "2011": 637,
+      "2012": 914,
+      "2013": 546,
+      "2014": 367,
+      "2015": 331,
+      "2016": 523,
+      "2017": 429,
+      "2018": 482,
+      "2019": 753,
+      "2020": 841,
+      "2021": 1142,
+      "2022": 654,
+      "2023": 955,
+      "2024": 1249,
+      "2025": 1269,
+      "2026": 790
+     }
+    },
+    "did_you_mean": null
+   }
+  }
+ ]
+}

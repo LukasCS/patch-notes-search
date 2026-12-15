@@ -1,0 +1,338 @@
+{
+ "engine": "opensearch 2.19.1",
+ "entries": 16691,
+ "indexed": 16691,
+ "games": 5,
+ "first_year": 2004,
+ "last_year": 2026,
+ "undated": 148,
+ "index_seconds": 1.02,
+ "typos": {
+  "rows": [
+   {
+    "typed": "multipalyer",
+    "meant": "multiplayer",
+    "exact": {
+     "total": 0,
+     "meant_in_top10": false
+    },
+    "typos": {
+     "total": 228,
+     "meant_in_top10": true
+    },
+    "did_you_mean": "multiplayer"
+   },
+   {
+    "typed": "rolercoaster",
+    "meant": "rollercoaster",
+    "exact": {
+     "total": 0,
+     "meant_in_top10": false
+    },
+    "typos": {
+     "total": 12,
+     "meant_in_top10": true
+    },
+    "did_you_mean": "rollercoaster"
+   },
+   {
+    "typed": "screnshot",
+    "meant": "screenshot",
+    "exact": {
+     "total": 0,
+     "meant_in_top10": false
+    },
+    "typos": {
+     "total": 75,
+     "meant_in_top10": true
+    },
+    "did_you_mean": "screenshot"
+   },
+   {
+    "typed": "pathfinidng",
+    "meant": "pathfinding",
+    "exact": {
+     "total": 0,
+     "meant_in_top10": false
+    },
+    "typos": {
+     "total": 23,
+     "meant_in_top10": true
+    },
+    "did_you_mean": "pathfinding"
+   },
+   {
+    "typed": "tranlsation",
+    "meant": "translation",
+    "exact": {
+     "total": 0,
+     "meant_in_top10": false
+    },
+    "typos": {
+     "total": 152,
+     "meant_in_top10": true
+    },
+    "did_you_mean": "translation"
+   },
+   {
+    "typed": "crahs",
+    "meant": "crash",
+    "exact": {
+     "total": 0,
+     "meant_in_top10": false
+    },
+    "typos": {
+     "total": 774,
+     "meant_in_top10": true
+    },
+    "did_you_mean": "crash"
+   },
+   {
+    "typed": "vehicel",
+    "meant": "vehicle",
+    "exact": {
+     "total": 0,
+     "meant_in_top10": false
+    },
+    "typos": {
+     "total": 884,
+     "meant_in_top10": true
+    },
+    "did_you_mean": "vehicle"
+   },
+   {
+    "typed": "stattion",
+    "meant": "station",
+    "exact": {
+     "total": 0,
+     "meant_in_top10": false
+    },
+    "typos": {
+     "total": 470,
+     "meant_in_top10": true
+    },
+    "did_you_mean": "station"
+   },
+   {
+    "typed": "resoluton",
+    "meant": "resolution",
+    "exact": {
+     "total": 0,
+     "meant_in_top10": false
+    },
+    "typos": {
+     "total": 75,
+     "meant_in_top10": true
+    },
+    "did_you_mean": "resolution"
+   },
+   {
+    "typed": "keybord",
+    "meant": "keyboard",
+    "exact": {
+     "total": 0,
+     "meant_in_top10": false
+    },
+    "typos": {
+     "total": 58,
+     "meant_in_top10": true
+    },
+    "did_you_mean": "keyboard"
+   },
+   {
+    "typed": "soundtrak",
+    "meant": "soundtrack",
+    "exact": {
+     "total": 0,
+     "meant_in_top10": false
+    },
+    "typos": {
+     "total": 2,
+     "meant_in_top10": true
+    },
+    "did_you_mean": "soundtrack"
+   },
+   {
+    "typed": "helicoptor",
+    "meant": "helicopter",
+    "exact": {
+     "total": 0,
+     "meant_in_top10": false
+    },
+    "typos": {
+     "total": 29,
+     "meant_in_top10": true
+    },
+    "did_you_mean": "helicopter"
+   },
+   {
+    "typed": "aircarft",
+    "meant": "aircraft",
+    "exact": {
+     "total": 0,
+     "meant_in_top10": false
+    },
+    "typos": {
+     "total": 99,
+     "meant_in_top10": true
+    },
+    "did_you_mean": "aircraft"
+   },
+   {
+    "typed": "signall",
+    "meant": "signal",
+    "exact": {
+     "total": 111,
+     "meant_in_top10": true
+    },
+    "typos": {
+     "total": 111,
+     "meant_in_top10": true
+    },
+    "did_you_mean": "signals"
+   },
+   {
+    "typed": "tunell",
+    "meant": "tunnel",
+    "exact": {
+     "total": 0,
+     "meant_in_top10": false
+    },
+    "typos": {
+     "total": 115,
+     "meant_in_top10": true
+    },
+    "did_you_mean": "tunnels"
+   },
+   {
+    "typed": "brigde",
+    "meant": "bridge",
+    "exact": {
+     "total": 0,
+     "meant_in_top10": false
+    },
+    "typos": {
+     "total": 187,
+     "meant_in_top10": true
+    },
+    "did_you_mean": "bridge"
+   },
+   {
+    "typed": "contruction",
+    "meant": "construction",
+    "exact": {
+     "total": 0,
+     "meant_in_top10": false
+    },
+    "typos": {
+     "total": 138,
+     "meant_in_top10": true
+    },
+    "did_you_mean": "construction"
+   },
+   {
+    "typed": "scenaro",
+    "meant": "scenario",
+    "exact": {
+     "total": 0,
+     "meant_in_top10": false
+    },
+    "typos": {
+     "total": 428,
+     "meant_in_top10": true
+    },
+    "did_you_mean": "scenario"
+   },
+   {
+    "typed": "campagin",
+    "meant": "campaign",
+    "exact": {
+     "total": 0,
+     "meant_in_top10": false
+    },
+    "typos": {
+     "total": 124,
+     "meant_in_top10": true
+    },
+    "did_you_mean": "campaign"
+   },
+   {
+    "typed": "reserach",
+    "meant": "research",
+    "exact": {
+     "total": 0,
+     "meant_in_top10": false
+    },
+    "typos": {
+     "total": 215,
+     "meant_in_top10": true
+    },
+    "did_you_mean": "research"
+   },
+   {
+    "typed": "artilery",
+    "meant": "artillery",
+    "exact": {
+     "total": 0,
+     "meant_in_top10": false
+    },
+    "typos": {
+     "total": 27,
+     "meant_in_top10": true
+    },
+    "did_you_mean": "artillery"
+   },
+   {
+    "typed": "widnow",
+    "meant": "window",
+    "exact": {
+     "total": 0,
+     "meant_in_top10": false
+    },
+    "typos": {
+     "total": 1320,
+     "meant_in_top10": true
+    },
+    "did_you_mean": "window"
+   },
+   {
+    "typed": "contoller",
+    "meant": "controller",
+    "exact": {
+     "total": 0,
+     "meant_in_top10": false
+    },
+    "typos": {
+     "total": 14,
+     "meant_in_top10": false
+    },
+    "did_you_mean": "controlled"
+   },
+   {
+    "typed": "timetabel",
+    "meant": "timetable",
+    "exact": {
+     "total": 0,
+     "meant_in_top10": false
+    },
+    "typos": {
+     "total": 31,
+     "meant_in_top10": true
+    },
+    "did_you_mean": "timetable"
+   }
+  ],
+  "exact_found": 1,
+  "typos_found": 23,
+  "suggestion_right": 21,
+  "count": 24
+ },
+ "speed": {
+  "searches": 1200,
+  "distinct": 60,
+  "engine_p50_ms": 6.0,
+  "engine_p95_ms": 10.0,
+  "request_p50_ms": 10.7,
+  "request_p95_ms": 16.5
+ }
+}
